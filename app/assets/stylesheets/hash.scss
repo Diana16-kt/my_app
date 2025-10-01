@@ -1,0 +1,15 @@
+.tabla-persona {
+  border-collapse: collapse;
+  width: 50%;
+  margin: 20px auto;
+}
+
+.tabla-persona td {
+  border: 2px solid black;
+  padding: 10px;
+}
+
+.tabla-persona td:first-child {
+  background-color: lightblue;
+  font-weight: bold;
+}
